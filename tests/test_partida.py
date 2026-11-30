@@ -1,6 +1,7 @@
 import unittest
 
 from quiz.modelo import Partida, Pregunta, validar_alias
+from quiz.preguntas import BANCO_PREGUNTAS
 
 
 class TestPartida(unittest.TestCase):
@@ -52,6 +53,28 @@ class TestPartida(unittest.TestCase):
             validar_alias("   ")
         with self.assertRaises(ValueError):
             validar_alias("A")
+
+    def test_siguiente_sin_responder_lanza_runtime_error(self) -> None:
+        partida = Partida("Ana", self.preguntas)
+        with self.assertRaises(RuntimeError):
+            partida.siguiente()
+
+    def test_recorrer_banco_completo_termina_partida_y_bloquea_extras(self) -> None:
+        partida = Partida("Oscar", BANCO_PREGUNTAS)
+        self.assertEqual(partida.total, 10)
+
+        while not partida.terminada:
+            actual = partida.pregunta_actual
+            self.assertIsNotNone(actual)
+            partida.responder(actual.indice_correcto)
+            partida.siguiente()
+
+        self.assertTrue(partida.terminada)
+        self.assertIsNone(partida.pregunta_actual)
+        self.assertEqual(partida.aciertos, 10)
+        self.assertEqual(partida.puntaje, 100)
+        self.assertFalse(partida.responder(0))
+        self.assertEqual(partida.aciertos, 10)
 
 
 if __name__ == "__main__":
