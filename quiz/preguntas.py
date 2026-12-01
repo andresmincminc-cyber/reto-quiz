@@ -15,9 +15,9 @@ BANCO_PREGUNTAS = [
     ),
     Pregunta(
         id=3,
-        enunciado="¿En qué año fue el Grito de Independencia, el 20 de julio?",
-        opciones=["1810", "1819", "1821", "1830"],
-        indice_correcto=0,
+        enunciado="¿Cuál es el nombre del himno nacional de Colombia?",
+        opciones=["Tierra querida", "oh gloria inmarsecible", "Colombia inmortal", "libertad patria"],
+        indice_correcto=1,
     ),
     Pregunta(
         id=4,
@@ -27,8 +27,8 @@ BANCO_PREGUNTAS = [
     ),
     Pregunta(
         id=5,
-        enunciado="¿Qué escritor colombiano ganó el Premio Nobel de Literatura en 1982?",
-        opciones=["Jorge Isaacs", "Gabriel García Márquez", "Álvaro Mutis", "Fernando Vallejo"],
+        enunciado="¿Qué famoso narcotraficante colombiano murió el 2 de diciembre de 1993?",
+        opciones=["Gonzalo Rodríguez Gacha", "Pablo Escobar", "Carlos Lehder", "Gilberto Rodríguez Orejuela"],
         indice_correcto=1,
     ),
     Pregunta(
@@ -39,20 +39,20 @@ BANCO_PREGUNTAS = [
     ),
     Pregunta(
         id=7,
-        enunciado="¿En qué ciudad se celebra la Feria de las Flores?",
-        opciones=["Cali", "Bogotá", "Medellín", "Cartagena"],
+        enunciado="¿Cuál fue el primer equipo colombiano en ganar la Copa Libertadores?",
+        opciones=["america de Cali", "deportivo cali", "nacional", "millonarios"],
         indice_correcto=2,
     ),
     Pregunta(
         id=8,
-        enunciado="¿Qué cantante colombiana es la autora de «Hips Don't Lie»?",
-        opciones=["Karol G", "Shakira", "Greeicy", "Fanny Lu"],
+        enunciado="¿Cuántas veces ha ganado Colombia la Copa América masculina hasta 2026?",
+        opciones=["dos", "una", "tres", "ninguna"],
         indice_correcto=1,
     ),
     Pregunta(
         id=9,
-        enunciado="¿Cuál es la moneda de Colombia?",
-        opciones=["Dólar", "Bolívar", "Sol", "Peso colombiano"],
+        enunciado="¿Quién fue el máximo goleador del Mundial de Brasil 2014?",
+        opciones=["lionel messi", "neymar", "kylian mbappe", "james Rodriguez"],
         indice_correcto=3,
     ),
     Pregunta(
