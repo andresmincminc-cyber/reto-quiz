@@ -16,7 +16,7 @@ BANCO_PREGUNTAS = [
     Pregunta(
         id=3,
         enunciado="¿Cuál es el nombre del himno nacional de Colombia?",
-        opciones=["Tierra querida", "oh gloria inmarsecible", "Colombia inmortal", "libertad patria"],
+        opciones=["Tierra querida", "Oh, gloria inmarcesible", "Colombia inmortal", "Libertad patria"],
         indice_correcto=1,
     ),
     Pregunta(
@@ -40,19 +40,19 @@ BANCO_PREGUNTAS = [
     Pregunta(
         id=7,
         enunciado="¿Cuál fue el primer equipo colombiano en ganar la Copa Libertadores?",
-        opciones=["america de Cali", "deportivo cali", "nacional", "millonarios"],
+        opciones=["América de Cali", "Deportivo Cali", "Atlético Nacional", "Millonarios"],
         indice_correcto=2,
     ),
     Pregunta(
         id=8,
         enunciado="¿Cuántas veces ha ganado Colombia la Copa América masculina hasta 2026?",
-        opciones=["dos", "una", "tres", "ninguna"],
+        opciones=["Dos", "Una", "Tres", "Ninguna"],
         indice_correcto=1,
     ),
     Pregunta(
         id=9,
         enunciado="¿Quién fue el máximo goleador del Mundial de Brasil 2014?",
-        opciones=["lionel messi", "neymar", "kylian mbappe", "james Rodriguez"],
+        opciones=["Lionel Messi", "Neymar", "Kylian Mbappé", "James Rodríguez"],
         indice_correcto=3,
     ),
     Pregunta(
