@@ -37,5 +37,3 @@ Si ocurre `ErrorAlmacenamiento`, debe mostrar el mensaje al usuario.
 ## Pruebas manuales P1–P7
 Consultar `tests/pruebas_manuales.md`.
 
-## Ejecución
-Este módulo no requiere dependencias externas. Se utiliza con Python 3.
