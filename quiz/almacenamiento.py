@@ -27,7 +27,7 @@ def cargar_historial():
                     raise ValueError(f"Falta el campo '{campo}' en un registro.")
         return historial
     except (OSError, json.JSONDecodeError, ValueError) as exc:
-        raise ErrorAlmacenamiento(f"No se pudo leer el historial: {exc}") from exc
+        raise ErrorAlmacenamiento("No se pudo leer el historial. El archivo de datos está dañado o no se puede abrir.") from exc
 
 
 def guardar_partida(partida):
@@ -52,7 +52,8 @@ def guardar_partida(partida):
     except ErrorAlmacenamiento:
         raise
     except (OSError, TypeError, AttributeError, ValueError) as exc:
-        raise ErrorAlmacenamiento(f"No se pudo guardar la partida: {exc}") from exc
+        raise ErrorAlmacenamiento("No se pudo guardar la partida. Revisa que el archivo de datos se pueda escribir.") from exc
+    
 
 
 def mejores_cinco(historial):
