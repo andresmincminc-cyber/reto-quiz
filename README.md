@@ -12,7 +12,6 @@ Repositorio: https://github.com/andresmincminc-cyber/reto-quiz
 | Luis Stevan Daza Velasco | Interfaz gráfica, navegación con teclado y postales ilustradas. | `main.py`, `quiz/interfaz.py`, `quiz/postales/` |
 | Angela Sofia Vargas Ochoa | Guardado del historial, clasificación de las cinco mejores partidas y manejo de errores de almacenamiento. | `quiz/almacenamiento.py` |
 
-Nota sobre el historial de Git: los commits de `quiz/almacenamiento.py` aparecen a nombre de Oscar porque Sofia le entregó sus archivos y él los subió; el mensaje del commit lo indica («parte de Sofia»).
 
 ## Tema, lenguaje y mejora
 
